@@ -46,3 +46,5 @@
 45. Как запустить Oracle Stored Procedure с объектами базы данных IN/OUT?
 46. Приведите пример возникновения java.sql.SQLException: No suitable driver found.
 47. Best Practices в JDBC.
+
+### **[Ответы](http://javastudy.ru/interview/javaee-sql-jdbc-interview/)**
